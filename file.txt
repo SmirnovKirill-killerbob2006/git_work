@@ -2,4 +2,5 @@ Go home, Walter
 Fix email
 Footer text
 More footer changes
+Обновление для лабы №7.
 
